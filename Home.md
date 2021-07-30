@@ -9,9 +9,8 @@
 - [Figma UI/UX](https://www.figma.com/file/NqHqgEC23hKssdhVO5K2of/Landing-Page-Team-Pro?node-id=0%3A1)
 
 ## Role
-- Chairul : Page About dan Home
 - Melky : Navbar dan Tombol PS
 - Taufik : Page Members dan Sidebar Member
-- Asrul : Javascript Listener
-- Fachri : Responsive Tablet dan Mobile
+- Asrul : Javascript Listener, Responsive Tablet dan Mobile
+- Fachri : Page About dan Home
 
