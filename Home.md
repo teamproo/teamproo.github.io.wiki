@@ -13,5 +13,5 @@
 - Melky : Navbar dan Tombol PS
 - Taufik : Page Members dan Sidebar Member
 - Asrul : Javascript Listener
-- Responsive Tablet dan Mobile
+- Fachri : Responsive Tablet dan Mobile
 
