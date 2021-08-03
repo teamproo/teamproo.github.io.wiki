@@ -11,6 +11,6 @@
 ## Role
 - Melky : Navbar dan Tombol PS
 - Taufik : Page Members dan Sidebar Member
-- Asrul : Javascript Listener, Responsive Tablet dan Mobile
-- Fachri : Page About dan Home
+- Asrul : Javascript Listener
+- Fachri : Page About dan Home, Responsive Tablet dan Mobile
 
